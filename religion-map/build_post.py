@@ -86,14 +86,12 @@ txt.append(text(IN_X + 10, IN_Y + 24, M("კავკასია"), 18, 700, DE
 
 # right column: the point + method + source
 cx = 428
-txt.append(text(cx, 1112, M("ქრისტიანული „კუნძული“"), 26, 700, DEEP))
-txt.append(text(cx, 1146, M("კავკასიაში: საქართველო და სომხეთი"), 21, 700, ACC))
 body = ["ყოველი წერტილი 0,25°×0,25° უჯრაა (≈25 კმ).",
-        f"ფერი — უჯრაში ყველაზე ხშირი {colour_word};" if MODE == "religion" else "ფერი — უჯრაში ყველაზე ხშირი კონფესია;",
-        "ზომა — სალოცავების რაოდენობა.",
+        "წერტილის ფერი უჯრაში ყველაზე ხშირ " + ("რელიგიას" if MODE == "religion" else "კონფესიას"),
+        "აჩვენებს, ზომა კი სალოცავების რაოდენობას.",
         "ითვლება შენობები და არა მორწმუნეები."]
 for i, line in enumerate(body):
-    txt.append(text(cx, 1190 + i * 27, line, 19, 400, INK))
+    txt.append(text(cx, 1148 + i * 32, line, 21, 400, INK))
 txt.append(text(cx, 1312, "წყარო: OpenStreetMap-ის მონაწილეები (ODbL), 2026 წ. ნოემბერი", 15, 400, ACC))
 
 frame = f'<rect x="9" y="9" width="1062" height="1332" fill="none" stroke="{DEEP}" stroke-width="18"/>'
