@@ -3,8 +3,9 @@ import os, sys, time, urllib.parse, urllib.request
 
 OUT = sys.argv[1]
 os.makedirs(OUT, exist_ok=True)
-SERVERS = ["https://overpass-api.de/api/interpreter",
-           "https://overpass.kumi.systems/api/interpreter"]
+SERVERS = ["https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+           "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+           "https://overpass.private.coffee/api/interpreter"]
 Q = ('[out:csv(::lat,::lon,religion,denomination;false;"\\t")][timeout:180];'
      'nwr["amenity"="place_of_worship"]["religion"]({s},{w},{n},{e});out center;')
 
