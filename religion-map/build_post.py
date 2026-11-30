@@ -32,14 +32,14 @@ def text(x, y, s, size, weight=400, fill=DEEP, anchor="start", extra=""):
 
 
 if MODE == "religion":
-    title = "რელიგიების რუკა"
+    title = "სალოცავების რუკა"
     legend = [("christian", "#3b5ba9", "ქრისტიანობა"), ("muslim", "#2e8b57", "ისლამი"),
               ("jewish", "#3fa0dc", "იუდაიზმი"), ("buddhist", "#8b2a4e", "ბუდიზმი"),
               ("hindu", "#e2702f", "ინდუიზმი"), ("sikh", "#d4a52a", "სიქჰიზმი"),
               ("pagan", "#9a7d55", "წარმართობა")]
     colour_word = "რელიგია"
 else:
-    title = "რელიგიები და ეკლესიები"
+    title = "სალოცავები და კონფესიები"
     legend = [("catholic", "#3b5ba9", "კათოლიციზმი"), ("protestant", "#46a5c9", "პროტესტანტიზმი"),
               ("orthodox", "#7b4fb0", "მართლმადიდებლობა"), ("apostolic", "#d6457a", "სომხური სამოციქულო"),
               ("christian", "#9aa7c7", "ქრისტიანული (დაუზუსტ.)"), ("muslim", "#2e8b57", "ისლამი"),
