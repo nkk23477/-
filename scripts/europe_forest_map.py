@@ -73,10 +73,10 @@ for _,r in w[w.eu & w.v.notna()].iterrows():
 # small-state box
 small=[('LIE','Liechtenstein','ლიხტენშტაინი'),('AND','Andorra','ანდორა'),('LUX','Luxembourg','ლუქსემბურგი'),
        ('MLT','Malta','მალტა'),('MCO','Monaco','მონაკო'),('SMR','San Marino','სან-მარინო')]
-T={'ka':dict(title='ტყით დაფარული ტერიტორია ევროპასა და კავკასიაში',
+T={'ka':dict(title='ტყით დაფარული ტერიტორია',
              sub='ტყის ფართობი, % ქვეყნის ხმელეთის ფართობიდან · 2023',
              src='წყარო: მსოფლიო ბანკი / FAO, ტყის რესურსების შეფასება (AG.LND.FRST.ZS)',
-             nd='მონაცემი არ არის', small='მცირე ქვეყნები', tfs=19),
+             nd='მონაცემი არ არის', small='მცირე ქვეყნები', tfs=27),
        'en':dict(title='Forest Cover in Europe and the Caucasus',
              sub='Forest area as % of land area · 2023',
              src='Source: World Bank / FAO Global Forest Resources Assessment (AG.LND.FRST.ZS)',
