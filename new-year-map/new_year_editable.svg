@@ -51,10 +51,10 @@
 <circle cx="295.4" cy="583.6" r="4.5" fill="#fff" stroke="#070a18" stroke-width="2"/>
 <rect x="153.9" y="633.0" width="208.1" height="30" rx="15.0" fill="#070a18" stroke="#a9b8e6" stroke-width="1.8"/>
 <text x="258.0" y="653.4" text-anchor="middle" font-size="16" fill="#fff">ნიუ-იორკი <tspan fill="#a9b8e6">09:00</tspan></text>
-<path d="M168.2,607.8L190.0,502" stroke="#070a18" stroke-width="4.5"/><path d="M168.2,607.8L190.0,502" stroke="#a9b8e6" stroke-width="1.8"/>
+<path d="M168.2,607.8L178.0,470" stroke="#070a18" stroke-width="4.5"/><path d="M168.2,607.8L178.0,470" stroke="#a9b8e6" stroke-width="1.8"/>
 <circle cx="168.2" cy="607.8" r="4.5" fill="#fff" stroke="#070a18" stroke-width="2"/>
-<rect x="73.6" y="487.0" width="232.8" height="30" rx="15.0" fill="#070a18" stroke="#a9b8e6" stroke-width="1.8"/>
-<text x="190.0" y="507.4" text-anchor="middle" font-size="16" fill="#fff">ლოს-ანჯელესი <tspan fill="#a9b8e6">12:00</tspan></text>
+<rect x="61.6" y="455.0" width="232.8" height="30" rx="15.0" fill="#070a18" stroke="#a9b8e6" stroke-width="1.8"/>
+<text x="178.0" y="475.4" text-anchor="middle" font-size="16" fill="#fff">ლოს-ანჯელესი <tspan fill="#a9b8e6">12:00</tspan></text>
 <path d="M384.0,779.7L440.0,830" stroke="#070a18" stroke-width="4.5"/><path d="M384.0,779.7L440.0,830" stroke="#a9b8e6" stroke-width="1.8"/>
 <circle cx="384.0" cy="779.7" r="4.5" fill="#fff" stroke="#070a18" stroke-width="2"/>
 <rect x="372.2" y="815.0" width="135.5" height="30" rx="15.0" fill="#070a18" stroke="#a9b8e6" stroke-width="1.8"/>
